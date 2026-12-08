@@ -1,0 +1,47 @@
+{
+  "student": [
+    {
+      "name": "manikanta swami",
+      "email":"mainkanta@gmail.com",
+      "password":123,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Sampoorneshbabu23.jpg?utm_source=www.wikidata.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "id": "1"
+    },
+    {
+      "name": "harish Rao",
+      "email":"harish@gmail.com",
+      "password":123,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkWlTMKjcZBxkf1cqDI0sb8eaPdNbYvwppyc2-9jbH9hUcMlIFZdwo9zPd&s=10",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "name": "rabbit",
+      "email":"rabbit@gmail.com",
+      "password":123,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzPkc_Q-291gQhIHD7JVUH9j1bbulEKbQa2btDOzF7_Q&s=10"
+    },
+    {
+      "id": "4",
+      "name": "Donkey",
+      "email":"donkey@gmail.com",
+      "password":123,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPWFqJM5te6QKLdHb1QjfCR4ybXZln-TYDTc4I1gnhbQ&s=10"
+    },
+    {
+      "id": "5",
+      "name": "Monkey",
+      "email":"monkey@gmail.com",
+      "password":123,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZETIBHztISgGwDgXiLhAnwOOOu49U52aPQgUg3LBRtg&s"
+    },
+    {
+      "name": "rasagna",
+      "email":"rasagna@gmail.com",
+      "password":123,
+      "image": "https://img.magnific.com/premium-vector/drawing-woman-with-crown-crown_909058-17884.jpg?semt=ais_hybrid&w=740&q=80",
+      "id": "dlJ1h2CXUZM"
+    }
+  ]
+ 
+}
