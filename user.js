@@ -10,7 +10,7 @@ async function login(event) {
 
     try {
 
-        let res = await fetch("http://localhost:3000/student");
+        let res = await fetch("https://login-portal-api.onrender.com/student");
 
         if (!res.ok) {
             throw new Error("Something went wrong");

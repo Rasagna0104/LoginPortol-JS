@@ -3,7 +3,8 @@
 
 async function fetchData()
 {
-  let res=  await fetch("http://localhost:3000/student");
+
+  let res=  await fetch("https://login-portal-api.onrender.com/student");
     try{
        if(!res.ok)
        {
@@ -62,7 +63,8 @@ item.innerHTML=data.map((student)=>
 
 async function deleteData(id)
 {
-   let res= await fetch(`http://localhost:3000/student/${id}`,{"method":"DELETE"})
+   let res= await fetch(`https://login-portal-api.onrender.com/student/${id}`,{"method":"DELETE"})
+
     try {
         if(!res.ok)
         {
@@ -83,11 +85,11 @@ async function editData(id)
       let studentName=document.getElementById("name");
       let image=document.getElementById("image");
 
-     let res= await fetch(`http://localhost:3000/student/${id}`)
+     let res= await fetch(`https://login-portal-api.onrender.com/student/${id}`)
       try {
         if(!res.ok)
         {
-            throw new error("Data not getting into input fields......")
+            throw new Error("Data not getting into input fields......")
         }
         alert("data entered successfully");
         let data=await res.json();
@@ -117,8 +119,8 @@ async function editData(id)
     }
 
     let stMethod= studentId? "PUT":"POST";
-    let URL=studentId?`http://localhost:3000/student/${studentId}`:
-  "http://localhost:3000/student";
+    let URL=studentId?`https://login-portal-api.onrender.com/student/${studentId}`:
+  "https://login-portal-api.onrender.com/student";
    let res= await fetch(URL,
         {
         "method":stMethod,
